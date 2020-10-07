@@ -1,8 +1,8 @@
 Github のウィキ機能を試すためのリポジトリのWiki
 
-記述してある内容にとくに意味はないです。
-
 ## 目次
+
+この章に記述してある内容にとくに意味はないです.
 
 1. [🦈 さめ Git](🦈-さめ-Git)
 1. [📌-主な特徴](📌-主な特徴)
@@ -17,6 +17,7 @@ Github のウィキ機能を試すためのリポジトリのWiki
 - フッターは `_Footer.md` ファイルを作成
 - ウィキのライセンスはどのように扱われる? ➡ とりあえず 「[What license does the contents of a wiki have? - How to use Git and GitHub - GitHub Support Community](https://github.community/t/what-license-does-the-contents-of-a-wiki-have/2683)」 にあるようにフッターページに表記.
 - ブランチを切ってもウィキ上では確認できない?('topic/behavior-branch-in-wiki'を切ってある)
+- 本体リポジトリ? の issue をコミットから閉じようとしても出来ない(`close hankei6km/try-wiki#1` でも閉じなかった)
 
 ## 参考
 
