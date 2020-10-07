@@ -1,1 +1,1 @@
-Welcome to the try-wiki wiki!
+Github のウィキ機能を試すためのリポジトリのWiki
