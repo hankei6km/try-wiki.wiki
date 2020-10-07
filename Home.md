@@ -2,6 +2,8 @@ Github のウィキ機能を試すためのリポジトリのWiki
 
 記述してある内容にとくに意味はないです。
 
+`topic/behavior-branch-in-wiki`
+
 ## 目次
 
 1. [🦈 さめ Git](🦈-さめ-Git)
