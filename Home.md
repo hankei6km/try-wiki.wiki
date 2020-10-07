@@ -18,3 +18,9 @@ Github のウィキ機能を試すためのリポジトリのWiki
 - ウィキのライセンスはどのように扱われる? ➡ とりあえず 「[What license does the contents of a wiki have? - How to use Git and GitHub - GitHub Support Community](https://github.community/t/what-license-does-the-contents-of-a-wiki-have/2683)」 にあるようにフッターページに表記.
 - ブランチを切ってもウィキ上では確認できない?('topic/behavior-branch-in-wiki'を切ってある)
 
+## 参考
+
+- [ウィキでプロジェクトを文書化する - GitHub Docs](https://docs.github.com/ja/free-pro-team@latest/github/building-a-strong-community/documenting-your-project-with-wikis)
+- [Githubのwikiを使ってみよう！ - Qiita](https://qiita.com/developer-kikikaikai/items/cf7394a6ebaedca63c2b)
+- [GitHubのWikiに画像を貼付ける際にちょっと迷ったのでメモ。 - Qiita](https://qiita.com/jollyjoester/items/55a863d6b53f8ffd2d48)
+- [What license does the contents of a wiki have? - How to use Git and GitHub - GitHub Support Community](https://github.community/t/what-license-does-the-contents-of-a-wiki-have/2683) 
