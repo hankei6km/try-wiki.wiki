@@ -18,7 +18,7 @@ Github のウィキ機能を試すためのリポジトリのWiki
 - ウィキのライセンスはどのように扱われる? ➡ とりあえず 「[What license does the contents of a wiki have? - How to use Git and GitHub - GitHub Support Community](https://github.community/t/what-license-does-the-contents-of-a-wiki-have/2683)」 にあるようにフッターページに表記.
 - ブランチを切ってもウィキ上では確認できない?('topic/behavior-branch-in-wiki'を切ってある)
 - 本体リポジトリ? の issue をコミットから閉じようとしても出来ない(`close hankei6km/try-wiki#1` でも閉じなかった)
-- `og:image` 等について. https://github.com/hankei6km/try-wiki/wiki のソースを確認するとヘッダに記載はあるが、https://cards-dev.twitter.com/validator で試すと `ERROR: Fetching the page failed because it's denied by robots.txt.` となる(issues ページなどではエラーとならない). `wiki/robots.txt` が `40x` とならなずにリダイレクトされるからか?(他のディレクトリでは `robots.txt` は `40x` となる).
+- `og:image` 等について. https://github.com/hankei6km/try-wiki/wiki のソースを確認するとヘッダに記載はあるが、https://cards-dev.twitter.com/validator で試すと `ERROR: Fetching the page failed because it's denied by robots.txt.` となる(issues ページなどではエラーとならない). ~~`wiki/robots.txt` が `40x` とならなずにリダイレクトされるからか?(他のディレクトリでは `robots.txt` は `40x` となる).~~ `https://github.com/robots.txt` で `Disallow: /*/wiki*` されている.
 
 
 
